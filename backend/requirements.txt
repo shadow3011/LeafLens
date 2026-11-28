@@ -1,0 +1,10 @@
+# LeafLens backend dependencies
+# Install with: .\.venv\Scripts\pip.exe install -r backend\requirements.txt
+# (All packages below are already installed in the .venv)
+
+flask>=3.0.0
+flask-cors>=4.0.0
+tensorflow>=2.15.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+Pillow>=10.0.0

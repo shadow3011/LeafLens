@@ -1,0 +1,86 @@
+# ==============================================================================
+# LeafLens .gitignore
+# ==============================================================================
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.pytest_cache/
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Node.js / Vite Frontend ---
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+dist/
+dist-ssr/
+build/
+
+# --- Datasets (large — never commit) ---
+data/
+dataset/
+datasets/
+plantvillage/
+PlantVillage/
+
+# --- Temporary, scratch, backup, and archive files ---
+scratch/
+backend/models_backup/
+backend/candidate_test/
+test_candidate.py
+frontend.zip
+*.zip
+*.tar.gz
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+
+# --- Secrets & Environment files ---
+.env
+.env.*
+!.env.example
+kaggle.json
+.kaggle/
+*.pem
+*.key
+*credentials*.json
+
+# --- Jupyter / IPython ---
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# --- TensorFlow / Keras models ---
+# Ignore model binaries everywhere by default, EXCEPT the trained production
+# artifacts in backend/models/ (well within GitHub's 100 MB file size limit).
+*.h5
+*.keras
+!backend/models/leaflens_model.keras
+!backend/models/best_model.keras
+
+# --- Logs ---
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# --- IDE & OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,25 @@
+{
+  "_comment": "LeafLens class configuration.",
+  "_note": "Class ordering must match the trained model output indices.",
+  "classes": [
+    "Pepper__bell___Bacterial_spot",
+    "Pepper__bell___healthy",
+    "Potato___Early_blight",
+    "Potato___Late_blight",
+    "Potato___healthy",
+    "Tomato_healthy"
+  ],
+  "display_names": {
+    "Pepper__bell___Bacterial_spot": "Pepper — Bacterial Spot",
+    "Pepper__bell___healthy": "Pepper — Healthy",
+    "Potato___Early_blight": "Potato — Early Blight",
+    "Potato___Late_blight": "Potato — Late Blight",
+    "Potato___healthy": "Potato — Healthy",
+    "Tomato_healthy": "Tomato — Healthy"
+  },
+  "image_size": [
+    128,
+    128
+  ],
+  "num_classes": 6
+}
